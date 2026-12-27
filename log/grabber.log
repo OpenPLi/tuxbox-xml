@@ -39,8 +39,9 @@ Getting https://www.lyngsat.com/Optus-10.html ... (12 of 190)
 Satellites(name=Optus 10, position=1560, bands=Ku, transponders=22, feeds=0)
 Satellite(name=156.0E Optus 10, position=1560, transponders=22, feeds=0, duplicates=0)
 Getting https://www.lyngsat.com/JCSAT-2B.html ... (13 of 190)
-Satellites(name=JCSAT 2B, position=1540, bands=Ku, transponders=2, feeds=1)
-Satellite(name=154.0E JCSAT 2B, position=1540, transponders=2, feeds=0, duplicates=0)
+Satellites(name=JCSAT 2B, position=1540, bands=C Ku, transponders=3, feeds=1)
+Satellite(name=154.0E Ku-band JCSAT 2B, position=1540, transponders=2, feeds=0, duplicates=0)
+Satellite(name=154.0E C-band JCSAT 2B, position=1541, transponders=1, feeds=0, duplicates=0)
 Getting https://www.lyngsat.com/Optus-D1.html ... (14 of 190)
 Satellites(name=Optus D1, position=1520, bands=, transponders=0, feeds=0)
 Getting https://www.lyngsat.com/BRIsat.html ... (15 of 190)
@@ -601,8 +602,8 @@ Satellite(name=70.0W Ku-band Star One C4/D2, position=-700, transponders=48, fee
 Getting https://www.lyngsat.com/Arsat-1.html ... (151 of 190)
 Satellites(name=Arsat 1, position=-718, bands=Ku, transponders=20, feeds=11)
 Satellite(name=71.8W Arsat 1, position=-718, transponders=20, feeds=0, duplicates=0)
-Getting https://www.lyngsat.com/Amazonas-2.html ... (152 of 190)
-Satellites(name=Amazonas 2, position=-720, bands=, transponders=0, feeds=0)
+Getting https://www.lyngsat.com/Hispasat-72W-1.html ... (152 of 190)
+Satellites(name=Hispasat 72W-1, position=-720, bands=, transponders=0, feeds=0)
 Getting https://www.lyngsat.com/Nimiq-5.html ... (153 of 190)
 [FIXME] Transponder(12239 L DVB-S SR 21500 2/3 8PSK MIS -1 Gold 0 T2MI -1 PID 4096) auto-correcting DVB-S to DVB-S2 because modulation is not QPSK
 [FIXME] Transponder(12253 R DVB-S SR 21500 2/3 8PSK MIS -1 Gold 0 T2MI -1 PID 4096) auto-correcting DVB-S to DVB-S2 because modulation is not QPSK
@@ -822,4 +823,4 @@ Getting https://www.lyngsat.com/ChinaSat-3A.html ... (192 of 190)
 [ERR] Exception occured HTTPError('404 Client Error: Not Found for url: https://www.lyngsat.com/ChinaSat-3A.html'), skipping https://www.lyngsat.com/ChinaSat-3A.html ...
 Getting https://www.lyngsat.com/EchoStar-25.html ... (193 of 190)
 [ERR] Exception occured HTTPError('404 Client Error: Not Found for url: https://www.lyngsat.com/EchoStar-25.html'), skipping https://www.lyngsat.com/EchoStar-25.html ...
-Lyngsat(regions=asia-europe-atlantic-america, urls=190, satellites=209)
+Lyngsat(regions=asia-europe-atlantic-america, urls=190, satellites=210)
