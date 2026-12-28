@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
     lyngsat grabber 1.0.5
-    File created on 2026-12-27T08:34:16
+    File created on 2026-12-28T08:34:04
     BeautifulSoup Parser html5lib
     Lyngsat(regions=asia-europe-atlantic-america, urls=190, satellites=210)
 -->
@@ -729,12 +729,16 @@
 		<transponder frequency="4195000" symbol_rate="4166000" polarization="1" fec_inner="3" system="1" modulation="1" />
 	</sat>
 	<sat name="61.0W Ku-band Amazonas 3/5/Nexus" flags="1" position="-610">
+		<transponder frequency="11042000" symbol_rate="64000000" polarization="0" fec_inner="0" system="1" modulation="1" />
+		<transponder frequency="11112000" symbol_rate="67000000" polarization="1" fec_inner="0" system="1" modulation="1" />
+		<transponder frequency="11165000" symbol_rate="64000000" polarization="0" fec_inner="0" system="1" modulation="1" />
 		<transponder frequency="11262000" symbol_rate="19380000" polarization="0" fec_inner="3" system="0" modulation="1" />
 		<transponder frequency="11302000" symbol_rate="17160000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12005000" symbol_rate="64000000" polarization="0" fec_inner="0" system="1" modulation="1" />
 		<transponder frequency="12012000" symbol_rate="30000000" polarization="1" fec_inner="4" system="1" modulation="1" />
 		<transponder frequency="12052000" symbol_rate="30000000" polarization="1" fec_inner="4" system="1" modulation="1" />
 		<transponder frequency="12092000" symbol_rate="30000000" polarization="1" fec_inner="4" system="1" modulation="1" />
-		<transponder frequency="12132000" symbol_rate="30000000" polarization="1" fec_inner="2" system="0" modulation="1" />
+		<transponder frequency="12132000" symbol_rate="30000000" polarization="1" fec_inner="4" system="1" modulation="1" />
 		<transponder frequency="12230000" symbol_rate="30000000" polarization="0" fec_inner="4" system="1" modulation="1" />
 		<transponder frequency="12230000" symbol_rate="30000000" polarization="1" fec_inner="2" system="0" modulation="1" />
 		<transponder frequency="12270000" symbol_rate="30000000" polarization="0" fec_inner="2" system="1" modulation="2" />
@@ -1016,7 +1020,7 @@
 		<transponder frequency="11695000" symbol_rate="185000" polarization="1" fec_inner="3" system="0" modulation="1" />
 		<transponder frequency="12052000" symbol_rate="27500000" polarization="0" fec_inner="2" system="1" modulation="2" />
 		<transponder frequency="12052000" symbol_rate="27500000" polarization="1" fec_inner="3" system="0" modulation="1" />
-		<transponder frequency="12076000" symbol_rate="4000000" polarization="1" fec_inner="4" system="1" modulation="1" />
+		<transponder frequency="12076000" symbol_rate="4000000" polarization="1" fec_inner="3" system="1" modulation="1" />
 		<transponder frequency="12092000" symbol_rate="30000000" polarization="0" fec_inner="7" system="1" modulation="2" />
 		<transponder frequency="12108000" symbol_rate="4200000" polarization="1" fec_inner="2" system="1" modulation="1" />
 		<transponder frequency="12130000" symbol_rate="27500000" polarization="0" fec_inner="3" system="1" modulation="2" />
@@ -1476,7 +1480,7 @@
 	<sat name="4.8E C-band Astra 4A &amp; SES 5" flags="1" position="49">
 		<transponder frequency="3813000" symbol_rate="4800000" polarization="2" fec_inner="2" system="1" modulation="1" />
 		<transponder frequency="3821000" symbol_rate="4080000" polarization="2" fec_inner="2" system="1" modulation="1" />
-		<transponder frequency="3834000" symbol_rate="3585000" polarization="2" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3834000" symbol_rate="3500000" polarization="2" fec_inner="2" system="1" modulation="1" />
 		<transponder frequency="3844000" symbol_rate="2500000" polarization="3" fec_inner="3" system="1" modulation="1" />
 		<transponder frequency="3847000" symbol_rate="2480000" polarization="3" fec_inner="4" system="1" modulation="1" />
 		<transponder frequency="3851000" symbol_rate="4170000" polarization="3" fec_inner="2" system="1" modulation="1" />

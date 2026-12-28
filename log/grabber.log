@@ -451,9 +451,9 @@ Satellites(name=Intelsat 21, position=-580, bands=C Ku, transponders=47, feeds=4
 Satellite(name=58.0W C-band Intelsat 21, position=-581, transponders=31, feeds=0, duplicates=0)
 Satellite(name=58.0W Ku-band Intelsat 21, position=-580, transponders=16, feeds=0, duplicates=0)
 Getting https://www.lyngsat.com/Amazonas-3-5-Nexus.html ... (144 of 190)
-Satellites(name=Amazonas 3/5/Nexus, position=-610, bands=C Ku, transponders=30, feeds=0)
+Satellites(name=Amazonas 3/5/Nexus, position=-610, bands=C Ku, transponders=34, feeds=0)
 Satellite(name=61.0W C-band Amazonas 3/5/Nexus, position=-611, transponders=12, feeds=0, duplicates=0)
-Satellite(name=61.0W Ku-band Amazonas 3/5/Nexus, position=-610, transponders=18, feeds=0, duplicates=0)
+Satellite(name=61.0W Ku-band Amazonas 3/5/Nexus, position=-610, transponders=22, feeds=0, duplicates=0)
 Getting https://www.lyngsat.com/EchoStar-16.html ... (145 of 190)
 [FIXME] Transponder(12224 R DVB-S SR 21500 2/3 8PSK MIS -1 Gold 0 T2MI -1 PID 4096) auto-correcting DVB-S to DVB-S2 because modulation is not QPSK
 [FIXME] Transponder(12239 L DVB-S SR 21500 2/3 8PSK MIS -1 Gold 0 T2MI -1 PID 4096) auto-correcting DVB-S to DVB-S2 because modulation is not QPSK
