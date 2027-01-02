@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
     lyngsat grabber 1.0.5
-    File created on 2027-01-01T08:33:47
+    File created on 2027-01-02T08:33:49
     BeautifulSoup Parser html5lib
     Lyngsat(regions=asia-europe-atlantic-america, urls=189, satellites=209)
 -->
@@ -1403,7 +1403,6 @@
 		<transponder frequency="3825000" symbol_rate="4170000" polarization="3" fec_inner="2" system="1" modulation="2" />
 		<transponder frequency="3831000" symbol_rate="2190000" polarization="2" fec_inner="2" system="1" modulation="2" />
 		<transponder frequency="3833000" symbol_rate="1108000" polarization="2" fec_inner="1" system="0" modulation="1" />
-		<transponder frequency="3846000" symbol_rate="8160000" polarization="3" fec_inner="3" system="0" modulation="1" />
 		<transponder frequency="3873000" symbol_rate="7020000" polarization="3" fec_inner="3" system="1" modulation="2" />
 		<transponder frequency="3889000" symbol_rate="10250000" polarization="3" fec_inner="3" system="1" modulation="2" />
 		<transponder frequency="3900000" symbol_rate="7674000" polarization="3" fec_inner="3" system="1" modulation="2" />
@@ -2349,7 +2348,7 @@
 		<transponder frequency="12521000" symbol_rate="30000000" polarization="0" fec_inner="3" system="1" modulation="2" />
 		<transponder frequency="12554000" symbol_rate="7000000" polarization="1" fec_inner="2" system="1" modulation="1" />
 		<transponder frequency="12578000" symbol_rate="4800000" polarization="1" fec_inner="4" system="1" modulation="2" />
-		<transponder frequency="12601000" symbol_rate="27500000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12600000" symbol_rate="27500000" polarization="0" fec_inner="2" system="1" modulation="2" />
 		<transponder frequency="12685000" symbol_rate="27500000" polarization="0" fec_inner="2" system="1" modulation="2" />
 	</sat>
 	<sat name="42.0E Ka-band Türksat 3A/4A/5B/6A" flags="1" position="422">
